@@ -1,0 +1,125 @@
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      header {
+        background-color: darkgreen;
+        padding: 20px;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        margin: 0 30px;
+      }
+
+      i {
+        color: orangered;
+        margin-left: 30px;
+        margin-top: 10px;
+      }
+
+      nav h1 {
+        font-size: 50px;
+        color: antiquewhite;
+        margin-left: 20px;
+      }
+
+      nav ul {
+        display: flex;
+        margin-left: auto;
+        gap: 25px;
+        list-style: none;
+      }
+
+      nav ul li a {
+        color: whitesmoke;
+        text-decoration: none;
+        font-size: 18px;
+      }
+
+      nav button {
+        background-color: orangered;
+        border-radius: 25px;
+        padding: 5px 12px;
+        border: none;
+        color: white;
+        cursor: pointer;
+        margin-bottom: 35px;
+      }
+
+      #head   {
+  background-color: darkgreen;
+  color: goldenrod;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative; 
+    padding: 0px 0px 30px 0px;
+}
+.portfolio-text{
+  font-size: 10vh;
+}
+#scroll{
+  background-color: whitesmoke;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px auto; 
+}
+#down{
+  background-color: #daa520;
+  padding: 30px;
+}
+#scrollNav{
+  display: flex;
+  align-items: center;
+  font-size: 28px;
+}
+#scrollNav ul{
+  display: flex;
+        margin-left: auto;
+        gap: 25px;
+        list-style: none;
+        font-size: 18px;
+        margin-right: 35px;
+}
+.intro-container {
+  display: flex;
+  align-items: center;       
+  justify-content: space-around; 
+  gap: 40px;                 
+}
+
+/* .intro-text {
+  flex: 1;                  
+} */
+.intro-text h1{
+  font-family: 'Dancing Script', cursive;
+  font-size: 50px;
+  margin: 60px 0px 0px 80px;
+}
+.intro-text p{
+  margin: 10px 80px;
+}
+.intro-image img {
+  max-width: 350px;          
+  height: auto;
+  border-radius: 10px;       
+}
+.intro-text button{
+  background-color: orangered;
+        border-radius: 25px;
+        border: none;
+        color: white;
+        padding: 0px 10px;
+        margin: 20px 0px 0px 85px;
+}
+.intro-text i{
+  color: white;
+}
